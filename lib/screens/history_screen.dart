@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import '../models/overseas_mediclaim_model.dart';
 import '../services/history_service.dart';
 import '../widgets/result_popup.dart';
 import '../widgets/desktop_history_view.dart';
@@ -97,7 +98,9 @@ class _HistoryScreenState extends State<HistoryScreen> {
     } else if (item.type == 'Overseas Mediclaim') {
       sections = [
         ResultSection("Policy Plan", {
-          "Plan": details['Plan']?.toString() ?? '',
+          "Plan": OverseasMediclaimModel.shortPlan(
+            details['Plan']?.toString() ?? '',
+          ),
         }),
         ResultSection("Traveller Details", {
           "Full Name": details['Traveller Name']?.toString() ?? '',
