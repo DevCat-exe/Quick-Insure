@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.3.1] - 2026-12-09
+
+### Fixed
+
+- **Motor Insurance:** Updated tariff rates in the motor insurance premium calculator modal.
+
 ## [2.3.0] - 2026-10-02
 
 **Overseas Mediclaim Calculator**
