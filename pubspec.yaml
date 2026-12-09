@@ -23,6 +23,10 @@ dependencies:
   path_provider: ^2.1.1
   open_filex: ^4.7.0 # Replaces flutter_markdown
 
+dependency_overrides:
+  # image 4.11.0 uses ZLibDecoder.decodeLazy() removed from archive 4.x
+  image: ^4.12.0
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
