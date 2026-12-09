@@ -12,13 +12,13 @@ class MotorInsuranceModel {
 
     double insuranceFee;
     if (engineCC <= 1300) {
-      insuranceFee = 2795;
+      insuranceFee = 750;
     } else if (engineCC <= 1800) {
-      insuranceFee = 2873;
+      insuranceFee = 1250;
     } else if (engineCC <= 3000) {
-      insuranceFee = 2925;
+      insuranceFee = 1750;
     } else {
-      insuranceFee = 2990;
+      insuranceFee = 2250;
     }
 
     double premiumWithInsuranceFee = basePremium + insuranceFee;
@@ -27,7 +27,7 @@ class MotorInsuranceModel {
 
     double finalPremium = discountedPremium - (discountedPremium * (ncb / 100));
 
-    double extraCost = (passengers * 45) + (drivers * 30);
+    double extraCost = (passengers * 225) + (drivers * 150);
     finalPremium += extraCost;
 
     double vat = finalPremium * 0.15;
